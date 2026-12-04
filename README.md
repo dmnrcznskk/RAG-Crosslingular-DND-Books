@@ -1,4 +1,4 @@
-# Polskie pytania, angielskie zasady: wielojęzyczny RAG nad podręcznikiem D&D
+# Polskie pytania, angielskie zasady: wielojęzyczny RAG nad podręcznikami D&D
 
 Projekt końcowy z Przetwarzania Języka Naturalnego (PJATK, PJN 2026/27).
 
