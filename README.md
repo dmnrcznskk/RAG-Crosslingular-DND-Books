@@ -15,7 +15,7 @@
 - **Wejście:** pytanie w języku naturalnym, po polsku.
 - **Wyjście:** odpowiedź po polsku, wygenerowana na podstawie odnalezionych fragmentów anglojęzycznego SRD, wraz z odwołaniem do źródła (nazwa sekcji / fragment). Jeśli w źródłach nie ma odpowiedzi, system jasno to komunikuje zamiast zgadywać.
 
-### Przykład *(ilustracyjny, nie pochodzi z danych)*
+### Przykład
 
 > **Wejście:** „Co się stanie, kiedy punkty życia mojej postaci spadną do 0?”
 >
