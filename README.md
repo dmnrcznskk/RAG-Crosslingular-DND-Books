@@ -7,7 +7,7 @@
 ### Zastosowanie
 
 - **Odbiorca:** polskojęzyczni gracze i mistrzowie gry (DM), zwłaszcza początkujący lub słabiej znający angielski.
-- **Sytuacja użycia:** w trakcie sesji lub podczas przygotowań do niej pojawia się pytanie o konkretną zasadę. Podręczniki są obszerne, a znalezienie w nich właściwej reguły zajmuje dużo czasu. Dodatkowo oficjalny, darmowy dokument z zasadami gry — SRD (*System Reference Document*) — jest dostępny wyłącznie po angielsku.
+- **Sytuacja użycia:** w trakcie sesji lub podczas przygotowań do niej pojawia się pytanie o konkretną zasadę. Podręczniki są obszerne, a znalezienie w nich właściwej reguły zajmuje dużo czasu. Dodatkowo oficjalny, darmowy dokument z zasadami gry, czyli SRD (*System Reference Document*), jest dostępny wyłącznie po angielsku.
 - **Czynność, którą ułatwia:** szybkie znalezienie właściwej reguły i jej wyjaśnienie po polsku, ze wskazaniem fragmentu źródła, na którym opiera się odpowiedź.
 
 ### Wejście i wyjście
@@ -19,7 +19,7 @@
 
 > **Wejście:** „Co się stanie, kiedy punkty życia mojej postaci spadną do 0?”
 >
-> **Oczekiwany wynik:** „Postać traci przytomność. Na początku każdej swojej tury wykonuje rzut obronny przed śmiercią (*Death Saving Throw*) kością k20. Wynik 10 lub więcej to sukces, poniżej 10 — porażka. Trzy sukcesy stabilizują postać, a trzy porażki oznaczają śmierć. Naturalna 20 natychmiast przywraca postaci 1 PŻ, a naturalna 1 liczy się jako dwie porażki.
+> **Oczekiwany wynik:** „Postać traci przytomność. Na początku każdej swojej tury wykonuje rzut obronny przed śmiercią (*Death Saving Throw*) kością k20. Wynik 10 lub więcej to sukces, poniżej 10 to porażka. Trzy sukcesy stabilizują postać, a trzy porażki oznaczają śmierć. Naturalna 20 natychmiast przywraca postaci 1 PŻ, a naturalna 1 liczy się jako dwie porażki.
 > *Źródło: SRD 5.2.1, sekcja Death Saving Throws.*”
 
 ## 2. Granice projektu
@@ -45,18 +45,18 @@
 
 - **Zbiór:** System Reference Document 5.2.1 (SRD 5.2.1), Wizards of the Coast.
 - **Link:** https://www.dndbeyond.com/srd
-- **Licencja:** Creative Commons Attribution 4.0 (CC BY 4.0) — pozwala na legalne wykorzystanie i przetwarzanie tekstu pod warunkiem podania atrybucji (patrz niżej). Pozostałe podręczniki D&D są płatne i chronione prawem autorskim, dlatego nie są wykorzystywane w projekcie.
+- **Licencja:** Creative Commons Attribution 4.0 (CC BY 4.0). Pozwala na legalne wykorzystanie i przetwarzanie tekstu pod warunkiem podania atrybucji (patrz niżej). Pozostałe podręczniki D&D są płatne i chronione prawem autorskim, dlatego nie są wykorzystywane w projekcie.
 
 ### Charakterystyka danych
 
 - **Język:** angielski.
 - **Format i rozmiar:** PDF, ok. 364 strony.
-- **Zawartość:** podstawowe zasady gry oraz wybór klas, zaklęć, przedmiotów i potworów. SRD obejmuje tylko część materiału z podręczników — stąd wymóg, by system informował o braku odpowiedzi w źródłach.
-- **Sprawdzone fragmenty:** Death Saving Throws, stan Grappled, zaklęcie Fireball — tekst kompletny i czytelny; tabele wymagają starannej ekstrakcji z PDF-a.
-- **Etykiety:** korpus nie wymaga etykietowania — tekst SRD jest dzielony na fragmenty i indeksowany, a odpowiedź generowana na podstawie fragmentów odnalezionych dla danego pytania. Etykiety będą potrzebne wyłącznie do ewaluacji: przygotujemy własny zestaw pytań po polsku z oczekiwaną odpowiedzią i sekcją źródłową (częściowo na podstawie oficjalnego FAQ *Sage Advice Compendium*, wykorzystywanego jedynie jako punkt odniesienia).
+- **Zawartość:** podstawowe zasady gry oraz wybór klas, zaklęć, przedmiotów i potworów. SRD obejmuje tylko część materiału z podręczników, dlatego system musi informować o braku odpowiedzi w źródłach.
+- **Sprawdzone fragmenty:** Death Saving Throws, stan Grappled, zaklęcie Fireball. Tekst jest kompletny i czytelny, a tabele wymagają starannej ekstrakcji z PDF-a.
+- **Etykiety:** korpus nie wymaga etykietowania. Tekst SRD jest dzielony na fragmenty i indeksowany, a odpowiedź generowana na podstawie fragmentów odnalezionych dla danego pytania. Etykiety będą potrzebne wyłącznie do ewaluacji: przygotujemy własny zestaw pytań po polsku z oczekiwaną odpowiedzią i sekcją źródłową (częściowo na podstawie oficjalnego FAQ *Sage Advice Compendium*, wykorzystywanego jedynie jako punkt odniesienia).
 
 ### Ryzyko i plan awaryjny
 
-- **Dostęp:** pewny — dokument jest oficjalny, darmowy i na nieodwołalnej licencji.
+- **Dostęp:** pewny, ponieważ dokument jest oficjalny, darmowy i na nieodwołalnej licencji.
 - **Ryzyko:** trudności z czystą ekstrakcją tekstu i tabel z PDF-a.
-- **Plan awaryjny:** gotowe konwersje SRD 5.2.1 do formatu Markdown/JSON przygotowane przez społeczność, na tej samej licencji. W ostateczności — SRD 5.1 (edycja 2014, również CC BY 4.0) jako *zamiennik* korpusu, bez mieszania obu edycji.
+- **Plan awaryjny:** gotowe konwersje SRD 5.2.1 do formatu Markdown/JSON przygotowane przez społeczność, na tej samej licencji. W ostateczności SRD 5.1 (edycja 2014, również CC BY 4.0) jako *zamiennik* korpusu, bez mieszania obu edycji.
