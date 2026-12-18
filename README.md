@@ -2,6 +2,10 @@
 
 **Wielojęzyczny RAG do odpowiadania na pytania o zasady gry D&D 5e**
 
+## Zespół
+- Damian Raczyński (s29745)
+- Oskar Tarka (s30563)
+
 ## 1. Temat i problem
 
 ### Zastosowanie
